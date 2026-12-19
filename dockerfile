@@ -3,7 +3,7 @@
 # pins the GCC lane does. Those pins live in CppUTestFreertosDocker and nowhere
 # else. Renovate moves this digest when that image publishes (renovate.json);
 # the tag is the line it follows, and never what is pulled.
-FROM ghcr.io/cososo-ltd/cpputest-freertos:latest@sha256:db3b9a2948f772a1059567f96f6fdcb70b1e5fd3d4011eeb309efb8ce64743ed AS upstreams
+FROM ghcr.io/cososo-ltd/cpputest-freertos:latest@sha256:1ad8f4e19428d287dbaff4674a3aae9c0400732c5228248723868d7f493670c6 AS upstreams
 
 FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
 LABEL Description="Image for running CppUTest with Clang, with the upstream trees cpputest-freertos carries"
