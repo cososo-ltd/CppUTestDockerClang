@@ -5,7 +5,7 @@
 # the tag is the line it follows, and never what is pulled.
 FROM ghcr.io/cososo-ltd/cpputest-freertos:latest@sha256:1ad8f4e19428d287dbaff4674a3aae9c0400732c5228248723868d7f493670c6 AS upstreams
 
-FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
+FROM debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 LABEL Description="Image for running CppUTest with Clang, with the upstream trees cpputest-freertos carries"
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
